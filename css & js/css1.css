@@ -1,0 +1,76 @@
+/*Background image*/
+body {
+	font-family: Arial, sans-serif;
+	text-align: center;
+	background-image: url('../image/people-work-meeting.jpg');
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	color: white;
+	margin: 0;
+	padding: 0;
+}
+
+/*Video*/
+videoFrame {
+	width: 100%;
+	max-width: 650px; /* Max width of the video */
+	height: 500pxpx; /* Height of the video */
+	border: none; /* Remove default border */
+}
+
+/*Content*/
+header, section, footer {
+	padding: 20px;
+	background-color: rgba(0, 0, 0, 0.6);
+	margin: 20px;
+	border-radius: 10px;
+}
+
+header {
+	background-color: rgba(76, 175, 80, 0.8);
+}
+
+.features, .journey {
+	text-align:left;
+	margin: auto;
+	
+}
+.feature, .step {
+	margin-bottom: 10px;
+	line-height: 1.2;
+	font-size:18px;
+	margin-left: 170px;
+}
+
+.registration-section {
+	background-color: rgba(242, 242, 242, 0.8)
+	color: black;
+	padding: 20px;
+	margin-top: 20px;
+	border-radius: 10px;
+}
+
+.registration-section input {
+	padding: 8px;
+	margin: 5px;
+	width: 80%;
+	max-width: 300px;
+}
+
+.register-button {
+	padding: 10px 20px;
+	background-color: #4CAF50;
+	color: white;
+	border: none;
+	cursor: pointer;
+	border-radius: 5px;
+}
+
+.register-button:hover {
+	background-color: #45a049;
+}
+
+h2{
+	font-size:40px;
+}

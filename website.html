@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--link to css-->
+        <link href="css & js/style.css" rel="stylesheet"/>
+        <div class="introduction">
+
+            <!--webside theme and logo-->
+            <div class="headbar">
+               <img src="image/logo3.png" class="logo" alt="logo">
+               <img src="image/theme2.png" class="title" alt="title"> 
+                <audio id="musicplayer" preload="auto">
+                <source src="music/light heart.mp3" type="audio/mp3">
+            </audio>
+            <span id="playPauseBtn" class="music-icon" onclick="toggleMusic()">&#9835;</span>         
+            </div>  
+            <!--search bar-->
+            <div>
+            <div class="search-container">
+                <form action="/search" method="get">
+                    <input type="text" name="query" class="search-bar" placeholder="Search" required>
+                    <button type="submit" class="search-button">go</button>
+                    </form>
+                </div>
+                
+                <!--navigation bar-->
+                <nav>
+                    <ul class="navigation">
+                      <li> <a href="#">Home</a></li> 
+                      <div class="dropdown">
+                        <li> <a href="#" class="dropdownmenu">Product</a></li>
+                           <div class="dropdowncontent">
+                              <a href="subpage1.html">Nitendo Switch</a><br>
+                              <a>X-Box</a><br>
+                              <a>PS5</a><br>
+                              <a>VR glass</a>
+                            </div>
+                         </div>
+                      <li> <a href="#">Service</a></li>
+                      <li> <a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </head>
+
+    <body>
+        <!--show photos-->
+     <div class="photo-gallery">
+        <div class="photo">
+            <img src="image/photo-gallery1.jpeg"  alt="photoshow1">
+            <img src="image/photo-gallery3.jpeg" alt="photoshow2">
+            <img src="image/photo-gallery4.jpeg" alt="photoshow3">
+            <img src="image/photo-gallery5.jpeg" alt="photoshow4">
+            <img src="image/photo-gallery2.png"  alt="photoshow5">
+            <img src="image/photo-gallery6.jpeg"  alt="photoshow6">
+        </div>       
+     </div>
+
+     <!--main content and link to other page-->
+      <div class="fun">
+        <img src="image/meeting2.jpg" class="meeting" alt="meeting">
+        <h2 href="#" class="function1">Refusing boring<br>create more possibility</h2>
+        <a><button id="transfer" class="transfer">See</button></a>
+        <audio id="clicksound" src="music/click.mp3" preload="auto"></audio>
+      </div>
+      <div class="function2">
+         <h2>How does Nintendo<br>   change<br> your work style</h2>
+         <a><button id="transfer2" class="transfer2">Go journey</button></a>
+         <img src="image/training.jpg" alt="training" class="training">
+         <audio id="clicksound" src="music/click.mp3" preload="auto"></audio>
+      </div>
+      <div class="function3">
+        <h2>Start<br>Employee's training<br> with Nintendo</h2>
+        <a><button id="transfer3" class="transfer3">Start</button></a>
+        <img src="image/function3.jpg" alt="function3img" class="function3img">
+        <audio id="clicksound" src="music/click.mp3" preload="auto"></audio>
+      </div>
+      <!--
+         subscribe bar
+    -->
+         <div class="subscribe">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest updates and news directly to your inbox.</p>
+    
+        <form id="subscribe-form" onsubmit="return subscribe()">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+        <p id="response-message"></p>
+    </div>
+    </body>
+
+      <!--footer-->
+    <footer>
+        <div class="footerdiv">
+            <p>Privacy</p>
+            <p> Legal Info</p>    
+            <p>Cookie List</p>    
+            <p>©2024 Futurebridge</p>    
+        </div>
+    </footer>
+    <script src="css & js/Musicplayer.js"></script>
+    <script src="css & js/clicksound.js"></script>
+</html>
