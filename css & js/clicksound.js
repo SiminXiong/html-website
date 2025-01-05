@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 document.addEventListener("DOMContentLoaded", function() {
     const button = document.getElementById('transfer2');
-    const sound = document.getElementById('clicksound');
+    const sound = document.getElementById('clicksound2');
 
     if (button && sound) {
         button.addEventListener('click', function(event) {
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 document.addEventListener("DOMContentLoaded", function() {
     const button = document.getElementById('transfer3');
-    const sound = document.getElementById('clicksound');
+    const sound = document.getElementById('clicksound3');
 
     if (button && sound) {
         button.addEventListener('click', function(event) {
